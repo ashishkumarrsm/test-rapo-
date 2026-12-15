@@ -1,12 +1,9 @@
-const express= require("express")
+require("dotenv").config()
 
-const app = express();
-app.get("/",(req,res)=>{
-		res.send(`hello`);
-		}
-	)
+const app = require("./src/index.js")
 
-app.lession(3000,console.log (`this server is run in the port 3000`))
+const PORT= process.env.PORT
 
-
-
+app.listen(PORT,()=>{
+	console.log(`this server is run on the http://localhost:${PORT}`)
+})
