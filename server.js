@@ -6,7 +6,7 @@ app.get("/",(req,res)=>{
 		}
 	)
 
-app.lession(3000,console.log (`this server is run in the port 3000`);
+app.lession(3000,console.log (`this server is run in the port 3000`))
 
 
 
