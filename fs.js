@@ -1,7 +1,6 @@
 const fs = require('fs');
-
-const readFile = fs.readFileSync("a.txt","utf-8")
-
-const readFileB= fs.readFileSync("b.txt","utf-8")
-console.log(readFile)
-console.log(readFileB)
+function read (err,data ){
+console.log(`this is the data ${data } \n`)
+}
+fs.readFile("a.txt","utf-8",read)
+fs.readFile("b.txt","utf-8",read)
